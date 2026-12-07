@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on Advanced Certification Generative AI
+- 🔭 PHD in AI & Machine Learning in Bayesian statistics in predicting intend led sales opportunities.
 - 🌱 I’m currently learning LLM's, RAG's, Vector databaes and AI Agents 
 - 👯 I’m looking to collaborate on Generative AI projects
 - 🤔 I’m looking for help with getting Generative AI Projects to further improve my skills
